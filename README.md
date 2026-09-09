@@ -2,6 +2,8 @@
 
 [![lite-badge](https://jupyterlite.rtfd.io/en/latest/_static/badge.svg)](https://jupyterlite.github.io/demo)
 
+<a href="https://github.com/0xdhrv/js-notebook/stargazers"><img alt="GitHub stars" src="https://shieldcn.dev/github/stars/0xdhrv/js-notebook.svg?variant=secondary" /></a> <a href="https://github.com/0xdhrv/js-notebook/commits"><img alt="Last commit" src="https://shieldcn.dev/github/commits/0xdhrv/js-notebook.svg?variant=secondary" /></a> <a href="https://github.com/0xdhrv/js-notebook/actions"><img alt="CI" src="https://shieldcn.dev/github/ci/0xdhrv/js-notebook.svg?variant=secondary" /></a>
+
 JupyterLite deployed as a static site to GitHub Pages, for demo purposes.
 
 ## ✨ Try it in your browser ✨
